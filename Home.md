@@ -1,6 +1,6 @@
 Welcome to the Stargate Invasion (SGI) wiki!
 ## About
-A total conversion of Sins of a Solar Empire: Rebellion that rewrites all aspects of the game to bring the various Stargate franchises into the fold.
+SGI is a total conversion of Sins of a Solar Empire: Rebellion that rewrites all aspects of the game to bring the various Stargate franchises into the fold.
 
 ## News
 Read the latest updates and progress reports at [ModDB Articles](http://www.moddb.com/mods/stargate-invasion/articles)
