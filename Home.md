@@ -1,6 +1,6 @@
 Welcome to the Stargate Invasion (SGI) wiki!
 ## About
-A total conversion of SOASE that rewrites all aspects of the game to bring the various stargate franchises into the fold.
+A total conversion of Sins of a Solar Empire: Rebellion that rewrites all aspects of the game to bring the various Stargate franchises into the fold.
 
 ## Find Us
 * [ModDB](http://www.moddb.com/mods/stargate-invasion/)
