@@ -1,5 +1,5 @@
 # Stargate Invasion (SGI) Installation
-### Installing a Sins of Solar Empire mod
+### Installing a Sins of a Solar Empire mod
 For instructions on how to install a mod for Sins of a Solar Empire Rebellion, please see [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243) on Steam.
 
 ## Downloading the Stargate Invasion mod
