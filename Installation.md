@@ -11,8 +11,9 @@ Download the full mod and stay up to date with regular synchronization.
 3. Set the location of the local repository to the Sins of a Solar Empire mod folder as identified in [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243) on Steam.
 4. Start Sins of a Solar Empire and utilize the Option / Mods menu to enable SGI or replace the EnableMods.txt in the Sins mod folder with the EnableMods.txt file included with the SGI mod (verify the mod directory name in the EnableMods.txt file).
 5. Before starting a new SGI game, open the GitHub Desktop application and synchronize (or fetch) to get the latest code.
-### Download Archive - No Updates
+### Download Archive without Updates
 Download the full mod without synchronization.  Updating the mod requires another full download and installation.
-1. Download the [SGI mod Archive](https://github.com/StargateInvasion/SGI/archive/master.zip) (zip) from our code repository.  
-2. Extract the contents into the Sins of a Solar Empire mod folder as described in [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243) on Steam.
-3. Start Sins of a Solar Empire and utilize the Option / Mods menu to enable SGI or replace the EnableMods.txt in the Sins mod folder with the EnableMods.txt file included with the SGI mod (verify the mod directory name in the EnableMods.txt file).
+1. Download the [SGI mod Archive](https://github.com/StargateInvasion/SGI/archive/master.zip) (zip) from our code repository.
+2. If you have an existing mod folder for SGI, delete the old mod.
+3. Extract the contents of the archive into the Sins of a Solar Empire mod folder as described in [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243) on Steam.
+4. Start Sins of a Solar Empire and utilize the Option / Mods menu to enable SGI or replace the EnableMods.txt in the Sins mod folder with the EnableMods.txt file included with the SGI mod (verify the mod directory name in the EnableMods.txt file).
