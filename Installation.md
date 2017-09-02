@@ -7,10 +7,11 @@ There are two methods for downloading the development build of Stargate Invasion
 ### Download with Synchronized Updates
 Download the full mod and stay up to date with regular synchronization.
 1. Download and install [GitHub Desktop](https://desktop.github.com/) or use an alternative Git application.
-2. Navigate to the [SGI code repository](https://github.com/StargateInvasion/SGI) and click the green _"Clone or Download"_ button and select _"Open to Desktop"_.  This will launch your GitHub Desktop application.  
-3. Set the location of the local repository to the Sins of a Solar Empire mod folder as identified in [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243) on Steam.
-4. Start Sins of a Solar Empire and utilize the Option / Mods menu to enable SGI or replace the EnableMods.txt in the Sins mod folder with the EnableMods.txt file included with the SGI mod (verify the mod directory name in the EnableMods.txt file).
-5. Before starting a new SGI game, open the GitHub Desktop application and synchronize (or fetch) to get the latest code.
+2. If you have an existing mod folder for SGI, delete the old mod.
+3. Navigate to the [SGI code repository](https://github.com/StargateInvasion/SGI) and click the green _"Clone or Download"_ button and select _"Open to Desktop"_.  This will launch your GitHub Desktop application.  
+4. Set the location of the local repository to the Sins of a Solar Empire mod folder as identified in [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243) on Steam.
+5. Start Sins of a Solar Empire and utilize the Option / Mods menu to enable SGI or replace the EnableMods.txt in the Sins mod folder with the EnableMods.txt file included with the SGI mod (verify the mod directory name in the EnableMods.txt file).
+6. Before starting a new SGI game, open the GitHub Desktop application and synchronize (or fetch) to get the latest code.
 ### Download Archive without Updates
 Download the full mod without synchronization.  Updating the mod requires another full download and installation.
 1. Download the [SGI mod Archive](https://github.com/StargateInvasion/SGI/archive/master.zip) (zip) from our code repository.
