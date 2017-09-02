@@ -9,7 +9,7 @@ Download the full mod and stay up to date with regular synchronization.
 1. Identify your Sins of a Solar Empire mod folder (see [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243)). If you have an existing folder for SGI, delete the old mod.
 2. Download and install [GitHub Desktop](https://desktop.github.com/) or use an alternative Git application.  Restart your web browser.
 3. Navigate to the [SGI code repository](https://github.com/StargateInvasion/SGI) and click the green _"Clone or Download"_ button and select _"Open to Desktop"_.  This will launch your GitHub Desktop application.  
-4. Set the location of the local repository to the Sins of a Solar Empire mod folder with a suffix for an SGI directory. (i.e. "...\Sins of a Solar Empire Rebellion\Mods-Rebellion v1.85\SGI").
+4. Set the location of the local repository to the Sins of a Solar Empire mod folder with a suffix for an SGI directory. _(i.e. "...\Sins of a Solar Empire Rebellion\Mods-Rebellion v1.85\SGI")_.
 5. Start Sins of a Solar Empire and utilize the Option / Mods menu to enable SGI or replace the EnableMods.txt in the Sins mod folder with the EnableMods.txt file included with the SGI mod (verify the mod directory name in the EnableMods.txt file).
 6. Before starting a new SGI game, open the GitHub Desktop application and synchronize (or fetch) to get the latest code.
 ### Download Archive without Updates
