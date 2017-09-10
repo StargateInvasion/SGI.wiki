@@ -16,5 +16,5 @@ Download the full mod and stay up to date with regular synchronization.
 Download the full mod without synchronization.  Updating the mod requires another full download and installation.
 1. Identify your Sins of a Solar Empire mod folder (see [these instructions](https://steamcommunity.com/sharedfiles/filedetails/?id=226860243)). If you have an existing folder for SGI, delete the old mod.
 2. Download the [SGI mod Archive](https://github.com/StargateInvasion/SGI/archive/master.zip) (zip) from our code repository.
-3. Extract the contents of the archive into the Sins of a Solar Empire mod folder.
+3. Extract the contents of the archive into the Sins of a Solar Empire mod folder (i.e. "...\Sins of a Solar Empire Rebellion\Mods-Rebellion v1.85\SGI").
 4. Start Sins of a Solar Empire and utilize the Option / Mods menu to enable SGI or replace the EnableMods.txt in the Sins mod folder with the EnableMods.txt file included with the SGI mod (verify the mod directory name in the EnableMods.txt file).
