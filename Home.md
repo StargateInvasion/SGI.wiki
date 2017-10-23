@@ -17,4 +17,5 @@ Read the latest updates and progress reports at [ModDB Articles](http://www.modd
 ## Find Us
 * [ModDB](http://www.moddb.com/mods/stargate-invasion/)
 * [Facebook](https://www.facebook.com/sgirebellion/)
+* [Twitter](https://twitter.com/SGIMTeam)
 * [Discord](https://discordapp.com/channels/322849121956528139/322856260280254464)
