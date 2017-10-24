@@ -3,6 +3,7 @@ We were once thought to be destined to become the great fifth race in the next t
 As time would have it we didn't have over five years of peace, before fate took over. The great interstellar 
 War has raged for over a century now. Billions of life forms wiped from existence.
 We are now the last line of defense for all Life forms in the known universe.
+
 We have learned much from all corners of our reach. We have meet hundreds of races ,
 some of which are our allies and friends. Others we have met have not been so hospitable and have banded with our foes.
 The Jaffa Nation has risen from the ashes of what once was the Gouald empire. There rise has been
@@ -11,6 +12,7 @@ there ranks. They are a people that for the moment we consider allies, but as wi
 There fleets are great and number in the hundreds if not thousands! Our intelligence indicates
 there fleets are comprised of Hataks, as well as Anubis class ships. The Anubis class is of particular
 concern as they are a mighty warship capable of attacking ships, planets, and star base's with ease.
+
 One of the most powerful enemies of life itself the Wraith now have the means of interstellar
 hyperspace. There initial invasion forces were massive and the battles took many ships and
 people from both sides. The wraith had defeated the ancients, however they were not prepared
@@ -19,10 +21,12 @@ access to a number of zpm's and are using them. We fear that they have built yet
 facility somewhere in the milky way and Pegasus galaxies. We have also detected several massive
 wraith vessels on approach from Pegasus, our intelligence suggests that they are powered by zero point modules.
 We are preparing our defenses and making plans as best we can.
+
 When we were at our weakest moment another enemy emerged before us the Lucian Alliance. They
 took advantage of our forces being spread so thin among the stars and have taken many bases
 and systems. They are a ruthless people that only seek to conquer , destroy.
 They massacre anyone or anything that gets in there way!
+
 The Asurans once thought to be totally destroyed have reemerged from hiding. We are on a routine
 patrol mission when we stumbled upon them. We had discovered a massive planet the size of Jupiter
 swarming with nanite life. The Asurans once thought to be entirely wiped from existence
