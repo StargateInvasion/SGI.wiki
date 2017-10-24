@@ -39,8 +39,10 @@ built a Lantian class city ship as well as the Antues class which is capable of 
 It has been some time since we had last encountered the rogue Asgard of the Pegasus.
 But we knew it to be only a matter of time. With the Wraith busy fighting us on many fronts the Asgard attacked.
 There initial invasion fleets were massive with every major class of Asgard vessel. We had hoped that
-we may be able to form a alliance with them. However they are different breed of Asgard,
+we may be able to form an alliance with them. However they are different breed of Asgard,
 they do not seek peace, knowledge and friendship. Instead they seek to only better there genetic code
 at any means necessary. We were ill prepared for the opening salvos that started the war with them.
 We did manage to destroy a large number of there fleets. However they were able to form a strategic
 beachhead and take several worlds.
+
+We will fight!
