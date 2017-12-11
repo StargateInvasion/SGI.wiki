@@ -1,4 +1,4 @@
-We the people of the Earth called the Tauri have risen up and taken our rightful place among the stars.
+We the people of the Earth called the Tau'ri have risen up and taken our rightful place among the stars.
 We were once thought to be destined to become the great fifth race in the next thousand years or so.
 As time would have it we didn't have over five years of peace, before fate took over. The great interstellar 
 War has raged for over a century now. Billions of life forms wiped from existence.
