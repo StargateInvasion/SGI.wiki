@@ -6,8 +6,8 @@ We are now the last line of defense for all Life forms in the known universe.
 
 We have learned much from all corners of our reach. We have meet hundreds of races ,
 some of which are our allies and friends. Others we have met have not been so hospitable and have banded with our foes.
-The Jaffa Nation has risen from the ashes of what once was the Gouald empire. There rise has been
-turbulent to say the least. There are rumors of internal strife and talk of renegade Gouald still with in
+The Jaffa Nation has risen from the ashes of what once was the Goa'uld empire. There rise has been
+turbulent to say the least. There are rumors of internal strife and talk of renegade Goa'uld still with in
 there ranks. They are a people that for the moment we consider allies, but as with any alliance it can fail.
 There fleets are great and number in the hundreds if not thousands! Our intelligence indicates
 there fleets are comprised of Hataks, as well as Anubis class ships. The Anubis class is of particular
@@ -15,11 +15,11 @@ concern as they are a mighty warship capable of attacking ships, planets, and st
 
 One of the most powerful enemies of life itself the Wraith now have the means of interstellar
 hyperspace. There initial invasion forces were massive and the battles took many ships and
-people from both sides. The wraith had defeated the ancients, however they were not prepared
+people from both sides. The Wraith had defeated the ancients, however they were not prepared
 for humanities perseverance and determination to defend life and live. We now know that they have
 access to a number of zpm's and are using them. We fear that they have built yet another cloning
 facility somewhere in the milky way and Pegasus galaxies. We have also detected several massive
-wraith vessels on approach from Pegasus, our intelligence suggests that they are powered by zero point modules.
+Wraith vessels on approach from Pegasus, our intelligence suggests that they are powered by zero point modules.
 We are preparing our defenses and making plans as best we can.
 
 When we were at our weakest moment another enemy emerged before us the Lucian Alliance. They
